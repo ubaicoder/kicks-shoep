@@ -1,0 +1,100 @@
+img {
+    border-radius: 10px;
+    
+}
+
+/* Dropdown button fixes */
+.dropdown button {
+    width: 30% !important;
+    text-align: left;
+    background-color: white;
+    color: black;  /* Ensure text is visible */
+    border: 2px solid whitesmoke;
+    border-radius: 0px;
+    cursor: pointer; /* Improve UX */
+}
+
+/* Prevent conflicts with other buttons */
+button {
+    padding: 2px;
+    background-color: whitesmoke;
+    cursor: pointer; /* Add pointer cursor */
+}
+
+/* Flex layout for dropdown */
+.dropdown {
+    display: flex;
+    gap: 15px;
+}
+
+/* Ensure icons look correct */
+i {
+    margin: 2px;
+    padding: 2px;
+}
+
+/* Fix width issue */
+.addtobag button {
+    width: 100% !important; /* Ensure full width */
+   
+    text-align: center;
+    border: 2px solid;
+    border-radius: 0px;
+}
+
+/* Ensure consistent margin */
+.c10 {
+    margin-top: 15px;
+}
+
+/* Fix missing semicolon */
+#carouselExample {
+    margin-top: 15px;
+}
+
+/* Font fix for list items */
+li {
+    font-family: "Poetsen One", sans-serif;
+}
+
+/* Fix link styles */
+.link-styles {
+    text-decoration: none;
+    color: white;
+    display: inline-block; /* Ensure proper spacing */
+}
+.carousel-control-prev-icon{
+    background-color: blue !important;
+    border: 1px solid;
+    border-radius: 20px;
+}
+.carousel-control-next-icon{
+    background-color: beige;
+    border: 1px solid;
+    border-radius: 20px;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 5%; /* Adjust width if needed */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 40px; /* Adjust size if needed */
+  height: 40px;
+}
+
+/* Ensuring the carousel itself is positioned properly */
+.carousel {
+  position: relative;
+  width: 100%;
+}
+
+/* If the images are too small, make sure they are centered properly */
+.carousel-item img {
+  display: block;
+  margin: auto;
+}
+

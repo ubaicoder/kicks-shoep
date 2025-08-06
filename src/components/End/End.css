@@ -1,0 +1,33 @@
+.endd{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#eco img{
+    width: 40% !important;
+    border-radius: 50% !important;
+}
+.st h3{
+    font-family: "Roboto",sans-serif;
+    text-shadow: 0px 0px 2px black;
+}
+.endd h5{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.new1{
+    background-color: rgb(188, 187, 187);
+    border-radius: 50px;
+    display: flexbox;
+    justify-content: center;
+    align-items: center;
+    width: 70% !important;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+@media (min-width: 430px) {
+    .endd{
+        text-align: center;
+    }
+    .new1{
+        text-align: center;
+    }
+}

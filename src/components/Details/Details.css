@@ -1,0 +1,66 @@
+img{
+    border-radius: 10px;
+}
+.dropdown button{
+    width: 30% !important;
+    text-align: left;
+    background-color: white;
+    border: 2px solid whitesmoke;
+    border-radius: 0px;
+}
+.dropdown{
+    display: flex;
+    gap: 15px;
+}
+button{
+    padding: 2px;
+    background-color: whitesmoke;
+}
+i{
+    margin: 2px;
+    padding: 2px;
+}
+.addtobag button{
+    width: 94% !important;
+    text-align: center;
+    border: 2px solid;
+    border-radius: 0px;
+}
+.c10{
+    margin-top: 15px;
+}
+#carouselExample{
+    margin-top: 15px
+}
+li{
+    font-family: "Poetsen One",sans-serif;
+}
+.link-styles{
+    text-decoration: none;
+    color: white;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 5%; /* Adjust width if needed */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 40px; /* Adjust size if needed */
+  height: 40px;
+}
+
+/* Ensuring the carousel itself is positioned properly */
+.carousel {
+  position: relative;
+  width: 100%;
+}
+
+/* If the images are too small, make sure they are centered properly */
+.carousel-item img {
+  display: block;
+  margin: auto;
+}
+

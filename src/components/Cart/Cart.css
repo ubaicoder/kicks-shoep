@@ -1,0 +1,22 @@
+/* Cart Header */
+.cart-heading {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-weight: bold;
+    padding: 15px 0;
+}
+/* Align columns */
+.cart-column {
+    text-align: center;
+    width: 15%;
+}
+
+/* Make 'Item' column wider */
+.cart-item {
+    width: 25%;
+    text-align: left;
+}
+hr{
+    width: 100%;
+}

@@ -1,0 +1,87 @@
+const SportProd = [
+    {
+        id: "0",
+        b_name: "Nike",
+        s_name: "PEGASUS 41",
+        price: " 11895.00",
+        infor1: "Responsive cushioning in the Pegasus provides an energised ride for everyday road running.",
+        infor2: "This product is made with at least 20% recycled content by weight.",
+        infor3: "Experience lighter-weight energy return with dual Air Zoom units and a ReactX foam midsole.",
+        infor4: "Plus, improved engineered mesh on the upper decreases weight and increases breathability.",
+        infor5: "This product was responsibly designed utilising recycled materials from post-consumer and/or post-manufactured waste.",
+        img1: "../public/pegasus41.png",
+        img2: "../public/pegasus41side.png",
+        img3: "../public/pegasus41top.png"
+    },
+    {
+        id: "1",
+        b_name: "Nike",
+        s_name: "INVINCIBLE 3",
+        price: "16995.00",
+        infor1: "Maximum cushioning provides our most comfortable ride for everyday runs.",
+        infor2: "Experience a breathable Flyknit upper.",
+        infor3: "The robust platform of lightweight ZoomX foam that softens impact.",
+        infor4: "Plus, the midsole of this model is wider and taller than the last for even more cushioned comfort.",
+        infor5: "This product was responsibly designed utilising recycled materials from post-consumer and/or post-manufactured waste.",
+        img1: "/invincible.jpeg",
+        img2: "/invincible3side.jpeg",
+        img3: "/invincible3top.jpeg"
+    },
+    {
+        id: "2",
+        b_name: "Adidas",
+        s_name: "SUPERNOVA PRIMA",
+        price: "16999.00",
+        infor1: "Adidas Supernova Prima running shoes deliver comfort and confidence on the road to your personal running goals.",
+        infor2: "Lightweight Dreamstrike+ cushioning absorbs impact with each step.",
+        infor3: "With the most DREAMSTRIKE+ super-foam we've ever put in a shoe delivers extra premium comfort.",
+        infor4: "A fine-tuned Support Rod system with additional forefoot stability - provides smooth transitions as you build endurance.",
+        infor5: "Innovative, new Lighttraxion outsole technology provides grip while minimizing extra weight.",
+        img1: "../public/supernova.avif",
+        img2: "../public/supernovaside.avif",
+        img3: "../public/supernovatop.avif"
+    },
+    {
+        id: "3",
+        b_name: "Puma",
+        s_name: "FAST-R NITRO ELITE 2",
+        price: " 21999.00",
+        infor1: "FAST-R NITRO™ ELITE 2 is PUMA's ultimate race-day footwear with enhanced NITROFOAM™ ELITE and PWRPLATE technologies.",
+        infor2: "Enjoy a more propulsive ride and optimized running economy with increased stack heights and an aggressive shape.",
+        infor3: "The ULTRAWEAVE upper ensures a lightweight and secure fit.",
+        infor4: "From short distances to marathons, this shoe offers unbeatable speed and cushioning for your best performance yet.",
+        infor5: "PUMAGRIP: A durable rubber outsole that offers multi-surface traction.",
+        img1: "../public/fastrnitro.avif",
+        img2: "../public/fastrnitroside.avif",
+        img3: "../public/fastrnitrotop.avif"
+    },
+    {
+        id: "4",
+        b_name: "Asics",
+        s_name: "METASPEED SKY+",
+        price: " 23999.00",
+        infor1: "The METASPEED™ Sky+ racing shoe is designed for stride or cadence-style runners who are looking to start fast and finish faster.",
+        infor2: "The main difference between both shoes are the carbon plate positioning and shape.",
+        infor3: "The METASPEED™ Sky 2 shoe's reconstructed carbon plate helps you generate more compression at footstrike.",
+        infor4: "It provides more propulsive toe-off.",
+        infor5: "The midsole features a greater foam volume, which helps create an energized rebound.",
+        img1: "../public/metaspeed.webp",
+        img2: "../public/metaspeedside.webp",
+        img3: "../public/metaspeedtop.webp"
+    },
+    {
+        id: "5",
+        b_name: "New Balance",
+        s_name: "FUELCELL SUPERCOMP ELITE V4",
+        price: "19999.00",
+        infor1: "The FuelCell SC Elite v4 is a race day shoe designed for the moments when seconds really do count. The propulsive feeling of FuelCell is combined with a thinner carbon fiber plate, offering superior energy return in a li.",
+        infor2: "The propulsive feeling of FuelCell is combined with a thinner carbon fiber plate, offering superior energy return in a lightweight package.",
+        infor3: "Energy Arc pairs sport-specific carbon fiber plate geometry with strategic midsole voids, designed to increase stored energy to deliver a higher amount of total energy returned.",
+        infor4: "Solid rubber outsole.",
+        infor5: "FantomFit upper offers ultra-light bonded support.",
+        img1: "../public/elitev4.webp",
+        img2: "../public/elitev4side.webp",
+        img3: "../public/elitev4top.webp"
+    }
+];
+export default SportProd;

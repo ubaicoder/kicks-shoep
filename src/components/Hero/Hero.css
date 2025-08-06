@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Freeman&family=Poetsen+One&display=swap');
+.c2 img {
+  width: 80%;
+  display: block;
+  position: relative;
+  margin-left: 85px;
+}
+#second {
+  background: linear-gradient(rgba(15, 13, 13, 0.7), rgba(81, 78, 78, 0.7)),
+    url("../public/nikejordan2.jpg");
+  height: 700px;
+  width: auto;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  box-shadow: 1px 1px 15px;
+}
+ 
+.c2 h1{
+    position: absolute;
+    top: 420px;
+    left: 110px;
+    width: 25%;
+    margin-left: 35px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 900;
+    font-size: 41px;
+    color: white;
+    text-shadow: 2px 2px 5px white;
+    line-height: 3.5rem;
+}
+#second button{
+    margin-top: 560px;
+    margin-left: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+}
+#Bran{
+    padding: 5px;
+}
+#Bran img{
+    width: 55%;
+    display: inline-block;
+    margin: 3px;
+    padding: 3px;
+    aspect-ratio: 3/3;
+    object-fit: contain;
+} 
+.c8{
+    text-align: center;
+    font-family: "Poetsen One", sans-serif;
+    font-weight: 800;
+}
+.c3 h4{
+    font-family: "Poetsen One",sans-serif;
+}
+.press{
+  cursor: pointer;
+}
+.imgcon{
+  display: flex;
+  justify-content: center;
+  align-items:center;
+}
+@media (max-width: 988px) {
+  .imgcon{
+    width: 45% !important;
+  }
+  
+  .infomain{
+    width: 20% !important;
+  }
+  
+}

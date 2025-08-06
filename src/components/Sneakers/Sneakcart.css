@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Freeman&family=Poetsen+One&display=swap');
+
+
+.cds {
+    width: 20rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    border-radius: 12px; /* Smooth rounded corners */
+    background: #fff; /* Clean background */
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15); /* Soft shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect to make it more engaging */
+.cds:hover {
+    transform: translateY(-10px); /* Slight lift effect if it is translateX then it would move to right if the value is in negative if not then it move in right */
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.2); /* More pronounced shadow */
+}
+
+.cds img {
+    aspect-ratio: 1/1;
+    filter: drop-shadow(5px 5px 15px rgba(85, 188, 200, 0.4)); /* Subtle glow effect */
+}
+h1{
+ font-family: "Poetsen One", sans-serif;
+}
