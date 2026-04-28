@@ -1,8 +1,71 @@
-# React + Vite
+# 👟 Kicks - Shoe E-Commerce Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
+Kicks is a modern and responsive e-commerce web application for browsing and purchasing men’s and women’s footwear. The application focuses on delivering a smooth user experience with secure authentication, dynamic product display, and efficient cart management. Backend integration is currently in progress to enable full-stack functionality.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- 🔐 User Authentication (Auth0)
+- 🛒 Add to Cart & Manage Cart (Frontend State Management)
+- 👟 Browse Men’s & Women’s Shoes
+- 💳 Razorpay Payment UI Integration
+- ⚡ Fast & Dynamic UI using React
+- 📱 Fully Responsive Design
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Bootstrap
+
+### Backend *(In Progress)*
+- Node.js
+- Express.js
+- MongoDB
+
+### Tools & Services
+- Auth0 (Authentication)
+- Razorpay (Payment Gateway)
+- Git & GitHub
+
+## Future Scope
+- 🔗 Complete backend integration (APIs & database)
+- 🧾 Order management system
+- ❤️ Wishlist functionality
+- 📦 Order tracking
+- ☁️ Cloud deployment (AWS / Render)
+
+## 📂 Project Structure
+
+kicks-shoep/
+├── public/
+├── src/
+│ ├── components/
+│ ├── pages/
+│ ├── context/
+│ └── App.js
+├── package.json
+
+
+---
+
+## ⚙️ Installation
+
+```bash
+# Clone repo
+git clone https://github.com/ubaicoder/kicks-shoep.git
+cd kicks-shoep
+
+# Install dependencies
+npm install
+
+# Start the app
+npm start
+
+---
